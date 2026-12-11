@@ -25,6 +25,7 @@ See all my apps at [yoshito.me/apps](https://yoshito.me/apps/).
 ## 🛠 Tools
 
 - [webpin](https://github.com/YoshitoSuzuki/webpin) — Pin feedback on a web page and hand it to an AI agent along with the source file and line that generated it
+- [ux-copy-editor](https://github.com/YoshitoSuzuki/ux-copy-editor) — A Claude Code skill that rewrites Japanese UI text into the short, natural wording real apps use
 - [slide-viewer](https://github.com/YoshitoSuzuki/slide-viewer) — An embeddable slide viewer for PDF and PowerPoint with download protection
 - [local-embedding-search](https://github.com/YoshitoSuzuki/local-embedding-search) — A prototype for semantic book search using a local embedding model, with no external APIs
 - [dotfiles](https://github.com/YoshitoSuzuki/dotfiles) — Shell settings that work the same in zsh and bash
