@@ -1,6 +1,6 @@
 ## 👋 Hi there
 
-I'm Yoshito Suzuki, a Computer Science student and indie developer. I build and ship apps for iOS, macOS and Android on my own.
+I'm a Computer Science student and indie developer. I build and ship apps for iOS, macOS and Android on my own.
 
 - 📱 I have published 9 apps on the App Store, handling everything from planning to post-release maintenance
 - 🌐 I run my personal site [yoshito.me](https://yoshito.me) on my own server with GCP + Cloudflare
